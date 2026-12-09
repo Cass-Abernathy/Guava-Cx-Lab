@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4-A-Good-Time</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Inter&family=Rubik+Iso&family=Silkscreen&display=swap" rel="stylesheet">        
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<p class="intro">Use the phone to create a vanity phone number and write it on the bathroom walls!</p>
+<main class="layout">
+    <section class="phone-side">
+        <div class="screen">
+    <h1>Gimme Those Digits</h1>
+
+<label for="digits">Enter your phone number</label>
+<input type="text" id="digits" maxlength="10" placeholder="8135551234">
+<button id="find-button">Ring Ring</button>
+
+<p id="message"></p>
+
+<ul id="results"></ul>
+
+<div id="post-area" hidden>
+    <p>If you choose to post it to the bathroom stall, it will become public!</p>
+    <button id= "stall-button">IDGAF, let's write it on the stall, baby!</button>
+</div>
+</div>
+<div class ="keypad" aria-hidden="true">
+    <span>1</span> <span>2</span> <span>3</span>
+    <span>4</span> <span>5</span> <span>6</span>
+    <span>7</span> <span>8</span> <span>9</span>
+    <span>*</span> <span>0</span> <span>#</span>
+</div>
+
+</section>
+
+<section class="stall-side">
+
+<ul id="wall-list"></ul>
+</section>
+</main>
+<footer class="credits">
+    <p>Stall photo: <a href="https://www.facebook.com/groups/fansofmiddleearth9/posts/2078143632757309/">from a Facebook group post</a>. Word list: <a href="https://github.com/first20hours/google-10000-english">google-10000-english</a> by first20hours. Fonts: Silkscreen, Rubik Iso, Bungee, and Inter from Google Fonts.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

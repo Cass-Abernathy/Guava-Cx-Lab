@@ -1,0 +1,177 @@
+/* ==== THE WHOLE PAGE ==== */
+body {
+    margin: 0;
+    background-color: #111111;
+    color: white;
+}
+
+/* ==== TWO SIDES NEXT TO EACH OTHER ===== */
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.stall-side {
+    
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+    padding: 24px;
+    background-image: url("images/stall.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+.phone-side {
+    width: 380px;
+    flex-shrink:0;
+    background-color: #1a1a1a;
+    border: 3px solid #3a3a3a;
+    border-radius: 48px;
+    padding: 40px 24px 32px;
+    font-family: "Silkscreen", monospace;
+
+}
+
+/* ===== the blue screen ==== */
+.screen {
+    background-color: #1f5fd1;
+    border: 6px solid black;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.screen h1 {
+    font-size: 22px;
+    margin: 0 0 16px;
+}
+
+.screen label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+/*==== input and buttons on the screen ==== */
+.screen input,
+.screen button {
+    font-family: inherit;
+    font-size: 16px;
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 4px;
+    padding: 8px 10px;
+}
+
+.screen input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+.screen input::placeholder {
+    color: #a9c3f2;
+}
+
+.screen button {
+    cursor: pointer;
+}
+
+.screen button:hover {
+    background-color: white;
+    color: #1f5fd1;
+}
+
+/* ==== results list ==== */
+#results {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#results li {
+  margin-bottom: 6px;
+}
+
+#results input {
+    width: auto;
+    margin: 0 6px 0 0;
+    accent-color: white;
+}
+
+#post-area p{
+    font-size: 12px;
+}
+
+/*=== the keypad ==== */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.keypad span {
+    background-color: #2b2b2b;
+    border-radius: 12px;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 13px;
+    color: #cfcfcf;
+}
+
+/* ==== GRAFFITI ON THE STALL ==== */
+#wall-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    inset: 24px;
+}
+
+#wall-list li {
+    position: absolute;
+    font-family: "Rubik Iso", sans-serif;
+    font-size: clamp(22px, 3 vw, 36px);
+    white-space: nowrap;
+    text-shadow: 0 0 8px currentColor;
+}
+/* ==== THE INTRO SENTENCE ==== */
+.intro {
+    max-width: 1000px;
+    margin: 24px auto 0;
+    padding: 0 24px;
+    font-family: "Bungee", sans-serif;
+    font-size: 18px;
+    color: #dddddd;
+    text-align: center;
+}
+
+/* ==== CREDITS ==== */
+.credits {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px 24px;
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    color: #999999;
+}
+
+.credits a {
+    color: #cccccc;
+}
+/* ==== ON NARROW SCREENS, STACK THEM ==== */
+@media (max-width: 800px) {
+    .layout {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .phone-side {
+        width: auto;
+    }
+}
